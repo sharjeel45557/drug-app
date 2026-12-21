@@ -1,9 +1,31 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:00:00Z",
+  "generatedAt": "2026-12-21T00:00:00Z",
   "weekRange": "2026 Year-to-Date (Jan - Dec 2026)",
   "source": "PharmaPulse Weekly Briefing",
   "articles": [
+    {
+      "category": "FDA Regulatory",
+      "catClass": "cat-regulatory",
+      "borderClass": "border-regulatory",
+      "headline": "US FDA Names First Participants In Its Expedited IND Pilot And Proposes An Overhaul Of Clinical-Trial Sponsor And Investigator Responsibilities",
+      "details": "The US FDA announced the initial sponsor and qualified-research-institution participants in its Expedited Investigational New Drug (IND) Pilot Program and, separately, issued a proposed rule revising long-standing responsibilities of clinical-trial sponsors and investigators.",
+      "drugs": "US FDA (CDER/CBER); Expedited IND Pilot Program participants; clinical-trial sponsors, investigators and CROs",
+      "impact": "Faster IND clearance for selected programs could shorten early-stage development timelines, while the proposed rule would modernize decades-old trial-conduct obligations with cost and compliance implications for sponsors and CROs. The moves extend the agency's 2026 push to streamline drug development and regulatory review.",
+      "date": "2026-12-18",
+      "id": 1
+    },
+    {
+      "category": "FDA Regulatory",
+      "catClass": "cat-regulatory",
+      "borderClass": "border-regulatory",
+      "headline": "US FDA Exempts Dozens Of Class I And Class II Device Types From 510(k) Premarket Review",
+      "details": "In a pair of 17 December Federal Register notices, the FDA exempted 32 Class I and Class II medical-device types from 510(k) premarket notification, with 11 of the Class II types subject to additional conditions, after concluding the categories no longer warrant premarket review.",
+      "drugs": "US FDA (CDRH); affected Class I and Class II medical-device manufacturers",
+      "impact": "Removing premarket-notification requirements cuts time-to-market and regulatory cost for the exempted device categories and lowers barriers for smaller medtech entrants. The action continues the administration's broader deregulatory agenda across FDA-regulated products.",
+      "date": "2026-12-17",
+      "id": 2
+    },
     {
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
@@ -13,7 +35,7 @@
       "drugs": "CagriSema (Glemway, Novo Nordisk) — semaglutide combined with the amylin analog cagrilintide, once-weekly subcutaneous injection; competes with Eli Lilly's Zepbound (tirzepatide) and Novo's own Wegovy (semaglutide); next-generation rivals include Lilly's retatrutide and oral orforglipron",
       "impact": "The approval extends Novo Nordisk's obesity franchise with a differentiated amylin-combination mechanism as it defends market share against Lilly's fast-growing Zepbound and braces for next-generation entrants. The first-in-class physical-function label claim could strengthen payer and prescriber positioning, though some analysts view CagriSema's ~22.7% weight loss as only modestly ahead of existing injectables, keeping competitive and pricing pressure intense in the booming obesity market. Novo expects a US launch in early January 2027.",
       "date": "2026-12-17",
-      "id": 1
+      "id": 3
     },
     {
       "category": "M&A / Deals",
@@ -24,7 +46,7 @@
       "drugs": "Valtoco (diazepam nasal spray, Neurelis) for acute repetitive seizures; acquirer Harmony Biosciences (maker of the narcolepsy drug Wakix/pitolisant); early-stage Neurelis assets NRL-1004 (intranasal olanzapine) and NRL-1049 (a ROCK inhibitor for cerebral cavernous malformations); competing rescue therapies include UCB's Nayzilam (midazolam nasal spray)",
       "impact": "The deal diversifies Harmony beyond its heavy reliance on single product Wakix, establishing a commercial epilepsy franchise anchored by a market-leading acute-seizure therapy as Wakix faces agreed generic entry around 2030. It brings Harmony immediate revenue plus an early-stage CNS pipeline, and extends the run of mid-size, bolt-on biopharma M&A seen through late 2026. Completion remains subject to antitrust clearance, targeted for the first quarter of 2027.",
       "date": "2026-12-16",
-      "id": 2
+      "id": 4
     },
     {
       "category": "M&A / Deals",
@@ -35,7 +57,7 @@
       "drugs": "CMT-133 (anti-TSLPxIL-33 bispecific, Clement Therapeutics); GSK; seller TCG Labs Soleil; competitive context includes Amgen/AstraZeneca's Tezspire (tezepelumab, anti-TSLP), Sanofi/Regeneron's itepekimab (anti-IL-33) and a rival TSLPxIL-33 bispecific from start-up Airfield Therapeutics",
       "impact": "The deal deepens GSK's respiratory franchise — where it already runs a Phase III TSLP inhibitor and faces looming patent expiries — by adding a dual-cytokine mechanism intended to broaden efficacy beyond single-target biologics. It intensifies competition in the crowded TSLP/IL-33 space and is the first acquisition of a TCG Labs Soleil portfolio company. For GSK, under CEO Luke Miels' dealmaking push, it is a relatively low-upfront, pipeline-building bet on next-generation respiratory biologics.",
       "date": "2026-12-16",
-      "id": 3
+      "id": 5
     },
     {
       "category": "Medtech",
@@ -46,7 +68,7 @@
       "drugs": "Galleri (GRAIL), a cell-free-DNA liquid-biopsy multi-cancer early detection test; GRAIL (formerly part of Illumina); emerging MCED competitors include Exact Sciences, Freenome and Guardant Health",
       "impact": "The approval is a landmark for the multi-cancer early detection field and gives GRAIL a first-mover regulatory position in a potentially large screening market. Near-term uptake hinges on reimbursement, which remains unresolved - GRAIL cut Galleri's self-pay price to $799 from $949, while Medicare coverage of FDA-approved MCED tests is not authorized until 2028. The decision validates liquid-biopsy cancer screening but leaves open questions on repeat-screening benefit-risk and real-world clinical utility.",
       "date": "2026-12-15",
-      "id": 4
+      "id": 6
     },
     {
       "category": "M&A / Deals",
@@ -57,7 +79,7 @@
       "drugs": "Setmelanotide (Imcivree, Rhythm Pharmaceuticals), an MC4R agonist in hypothalamic obesity, Bardet-Biedl syndrome and other rare MC4R-pathway obesities; AstraZeneca/Alexion; contingent value right linked to Prader-Willi syndrome",
       "impact": "This is AstraZeneca's largest acquisition since its 2021 Alexion buyout and converts a ~$10bn approach floated in early November into a definitive deal. AstraZeneca estimates a roughly $5bn peak-sales opportunity, hinging on expansion into hypothalamic obesity and the higher-risk Prader-Willi indication (to which it assigns about $1.1bn of value). The move extends AstraZeneca's push into cardiometabolic and obesity-adjacent markets alongside its oral GLP-1 elecoglipron, and signals continued big-pharma appetite for differentiated rare-disease and obesity assets.",
       "date": "2026-12-15",
-      "id": 5
+      "id": 7
     },
     {
       "category": "FDA Drug Approval",
@@ -68,7 +90,7 @@
       "drugs": "Ianalumab (Khondaya, Novartis), an anti-BAFF-receptor B-cell-depleting antibody; first targeted US treatment for severe Sjögren's disease; emerging competition includes Amgen's dazodalibep (Phase III OASIZ-301)",
       "impact": "The approval gives Novartis a first-mover position in a large, previously untreated autoimmune indication and supports its 'pipeline-in-a-product' strategy, with ianalumab also being developed across other B-cell-driven diseases; analysts see blockbuster potential. It opens a new competitive front against Amgen's dazodalibep and other entrants chasing the Sjögren's opportunity, and follows a positive approval recommendation in Japan and an ongoing EU review.",
       "date": "2026-12-15",
-      "id": 6
+      "id": 8
     },
     {
       "category": "Complete Response Letter",
@@ -79,7 +101,7 @@
       "drugs": "Relutrigine (Praxis Precision Medicines), a persistent-sodium-current blocker being developed for developmental and epileptic encephalopathies",
       "impact": "The rejection is a setback for Praxis in a high-need pediatric epilepsy area and pressures its near-term launch plans. However, the FDA indicated that the ongoing Phase III EMERALD trial could form the basis for a resubmission, leaving a path forward. The dispute highlights continued FDA scrutiny of single pivotal-trial efficacy packages in rare neurological indications.",
       "date": "2026-12-15",
-      "id": 7
+      "id": 9
     },
     {
       "category": "Phase III Clinical Trial",
@@ -90,7 +112,7 @@
       "drugs": "Tulisokibart (MK-7240/PRA023, Merck), an anti-TL1A antibody obtained via the $10.8bn Prometheus Biosciences acquisition; rival TL1A programs include Roche's afimkibart (RVT-3101) and Teva/Sanofi's duvakitug in inflammatory bowel disease",
       "impact": "Positive 52-week maintenance data de-risk Merck's lead TL1A asset and support ulcerative colitis filings, reinforcing the rationale for the Prometheus buyout as Keytruda nears its patent cliff. But the 'mixed' framing underscores how tight the TL1A race has become, with Roche and Teva/Sanofi advancing competing antibodies. Relative maintenance efficacy and dosing convenience are likely to decide share in the multibillion-dollar IBD biologics market.",
       "date": "2026-12-15",
-      "id": 8
+      "id": 10
     },
     {
       "category": "Phase III Clinical Trial",
@@ -101,10 +123,10 @@
       "drugs": "Milvexian (Bristol Myers Squibb/Johnson & Johnson, Librexia program), an oral Factor XIa inhibitor; competes with Bayer's approved asundexian (Sunharbo) in secondary stroke prevention; a remaining atrial fibrillation readout is due early 2027",
       "impact": "The stroke failure is a major blow to one of the most closely watched next-generation anticoagulant programs and casts doubt on the pivotal atrial fibrillation readout expected in early 2027. It contrasts sharply with Bayer's asundexian, which won FDA approval as Sunharbo and posted a positive Phase III OCEANIC-STROKE result, reshaping the competitive outlook for Factor XIa inhibitors. For BMS, it adds to pipeline pressure as the company seeks to offset Eliquis generic erosion.",
       "date": "2026-12-14",
-      "id": 9
+      "id": 11
     },
     {
-      "id": 10,
+      "id": 12,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -115,7 +137,7 @@
       "date": "2026-12-11"
     },
     {
-      "id": 11,
+      "id": 13,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -126,7 +148,7 @@
       "date": "2026-12-10"
     },
     {
-      "id": 12,
+      "id": 14,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -137,7 +159,7 @@
       "date": "2026-12-09"
     },
     {
-      "id": 13,
+      "id": 15,
       "category": "FDA Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -148,7 +170,7 @@
       "date": "2026-12-08"
     },
     {
-      "id": 14,
+      "id": 16,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -159,7 +181,7 @@
       "date": "2026-12-08"
     },
     {
-      "id": 15,
+      "id": 17,
       "category": "FDA Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -170,7 +192,7 @@
       "date": "2026-12-08"
     },
     {
-      "id": 16,
+      "id": 18,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -181,7 +203,7 @@
       "date": "2026-12-08"
     },
     {
-      "id": 17,
+      "id": 19,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -192,7 +214,7 @@
       "date": "2026-12-07"
     },
     {
-      "id": 18,
+      "id": 20,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -203,7 +225,7 @@
       "date": "2026-12-07"
     },
     {
-      "id": 19,
+      "id": 21,
       "category": "FDA Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -214,7 +236,7 @@
       "date": "2026-12-04"
     },
     {
-      "id": 20,
+      "id": 22,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -225,7 +247,7 @@
       "date": "2026-12-03"
     },
     {
-      "id": 21,
+      "id": 23,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -236,7 +258,7 @@
       "date": "2026-12-03"
     },
     {
-      "id": 22,
+      "id": 24,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -247,7 +269,7 @@
       "date": "2026-12-02"
     },
     {
-      "id": 23,
+      "id": 25,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -258,7 +280,7 @@
       "date": "2026-12-01"
     },
     {
-      "id": 24,
+      "id": 26,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -269,7 +291,7 @@
       "date": "2026-12-01"
     },
     {
-      "id": 25,
+      "id": 27,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -280,7 +302,7 @@
       "date": "2026-12-01"
     },
     {
-      "id": 26,
+      "id": 28,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -291,7 +313,7 @@
       "date": "2026-12-01"
     },
     {
-      "id": 27,
+      "id": 29,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -302,7 +324,7 @@
       "date": "2026-11-30"
     },
     {
-      "id": 28,
+      "id": 30,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -313,7 +335,7 @@
       "date": "2026-11-28"
     },
     {
-      "id": 29,
+      "id": 31,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -324,7 +346,7 @@
       "date": "2026-11-27"
     },
     {
-      "id": 30,
+      "id": 32,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -335,7 +357,7 @@
       "date": "2026-11-25"
     },
     {
-      "id": 31,
+      "id": 33,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -346,7 +368,7 @@
       "date": "2026-11-25"
     },
     {
-      "id": 32,
+      "id": 34,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -357,7 +379,7 @@
       "date": "2026-11-24"
     },
     {
-      "id": 33,
+      "id": 35,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -368,7 +390,7 @@
       "date": "2026-11-23"
     },
     {
-      "id": 34,
+      "id": 36,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -379,7 +401,7 @@
       "date": "2026-11-23"
     },
     {
-      "id": 35,
+      "id": 37,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -390,7 +412,7 @@
       "date": "2026-11-23"
     },
     {
-      "id": 36,
+      "id": 38,
       "category": "Phase III",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -401,7 +423,7 @@
       "date": "2026-11-23"
     },
     {
-      "id": 37,
+      "id": 39,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -412,7 +434,7 @@
       "date": "2026-11-20"
     },
     {
-      "id": 38,
+      "id": 40,
       "category": "Phase III",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -423,7 +445,7 @@
       "date": "2026-11-20"
     },
     {
-      "id": 39,
+      "id": 41,
       "category": "Generics",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -434,7 +456,7 @@
       "date": "2026-11-20"
     },
     {
-      "id": 40,
+      "id": 42,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -445,7 +467,7 @@
       "date": "2026-11-19"
     },
     {
-      "id": 41,
+      "id": 43,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -456,7 +478,7 @@
       "date": "2026-11-18"
     },
     {
-      "id": 42,
+      "id": 44,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -467,7 +489,7 @@
       "date": "2026-11-18"
     },
     {
-      "id": 43,
+      "id": 45,
       "category": "Phase III",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -478,7 +500,7 @@
       "date": "2026-11-17"
     },
     {
-      "id": 44,
+      "id": 46,
       "category": "FDA Drug Approval / Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -489,7 +511,7 @@
       "date": "2026-11-17"
     },
     {
-      "id": 45,
+      "id": 47,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -500,7 +522,7 @@
       "date": "2026-11-17"
     },
     {
-      "id": 46,
+      "id": 48,
       "category": "Industry R&D",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -511,7 +533,7 @@
       "date": "2026-11-17"
     },
     {
-      "id": 47,
+      "id": 49,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -522,7 +544,7 @@
       "date": "2026-11-16"
     },
     {
-      "id": 48,
+      "id": 50,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -533,7 +555,7 @@
       "date": "2026-11-16"
     },
     {
-      "id": 49,
+      "id": 51,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -544,7 +566,7 @@
       "date": "2026-11-16"
     },
     {
-      "id": 50,
+      "id": 52,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -555,7 +577,7 @@
       "date": "2026-11-16"
     },
     {
-      "id": 51,
+      "id": 53,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -566,7 +588,7 @@
       "date": "2026-11-15"
     },
     {
-      "id": 52,
+      "id": 54,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -577,7 +599,7 @@
       "date": "2026-11-13"
     },
     {
-      "id": 53,
+      "id": 55,
       "category": "Phase III",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -588,7 +610,7 @@
       "date": "2026-11-13"
     },
     {
-      "id": 54,
+      "id": 56,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -599,7 +621,7 @@
       "date": "2026-11-13"
     },
     {
-      "id": 55,
+      "id": 57,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -610,7 +632,7 @@
       "date": "2026-11-13"
     },
     {
-      "id": 56,
+      "id": 58,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -621,7 +643,7 @@
       "date": "2026-11-13"
     },
     {
-      "id": 57,
+      "id": 59,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -632,7 +654,7 @@
       "date": "2026-11-13"
     },
     {
-      "id": 58,
+      "id": 60,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -643,7 +665,7 @@
       "date": "2026-11-11"
     },
     {
-      "id": 59,
+      "id": 61,
       "category": "Phase III",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -654,7 +676,7 @@
       "date": "2026-11-11"
     },
     {
-      "id": 60,
+      "id": 62,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -665,7 +687,7 @@
       "date": "2026-11-10"
     },
     {
-      "id": 61,
+      "id": 63,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -676,7 +698,7 @@
       "date": "2026-11-10"
     },
     {
-      "id": 62,
+      "id": 64,
       "category": "Phase III",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -687,7 +709,7 @@
       "date": "2026-11-07"
     },
     {
-      "id": 63,
+      "id": 65,
       "category": "FDA Drug Approval / Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -698,7 +720,7 @@
       "date": "2026-11-05"
     },
     {
-      "id": 64,
+      "id": 66,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -709,7 +731,7 @@
       "date": "2026-11-05"
     },
     {
-      "id": 65,
+      "id": 67,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -720,7 +742,7 @@
       "date": "2026-11-05"
     },
     {
-      "id": 66,
+      "id": 68,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -731,7 +753,7 @@
       "date": "2026-11-05"
     },
     {
-      "id": 67,
+      "id": 69,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -742,7 +764,7 @@
       "date": "2026-11-04"
     },
     {
-      "id": 68,
+      "id": 70,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -753,7 +775,7 @@
       "date": "2026-11-04"
     },
     {
-      "id": 69,
+      "id": 71,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -764,7 +786,7 @@
       "date": "2026-11-04"
     },
     {
-      "id": 70,
+      "id": 72,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -775,7 +797,7 @@
       "date": "2026-11-02"
     },
     {
-      "id": 71,
+      "id": 73,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -786,7 +808,7 @@
       "date": "2026-10-30"
     },
     {
-      "id": 72,
+      "id": 74,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -797,7 +819,7 @@
       "date": "2026-10-30"
     },
     {
-      "id": 73,
+      "id": 75,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -808,7 +830,7 @@
       "date": "2026-10-30"
     },
     {
-      "id": 74,
+      "id": 76,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -819,7 +841,7 @@
       "date": "2026-10-30"
     },
     {
-      "id": 75,
+      "id": 77,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -830,7 +852,7 @@
       "date": "2026-10-30"
     },
     {
-      "id": 76,
+      "id": 78,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -841,7 +863,7 @@
       "date": "2026-10-29"
     },
     {
-      "id": 77,
+      "id": 79,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -852,7 +874,7 @@
       "date": "2026-10-28"
     },
     {
-      "id": 78,
+      "id": 80,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -863,7 +885,7 @@
       "date": "2026-10-27"
     },
     {
-      "id": 79,
+      "id": 81,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -874,7 +896,7 @@
       "date": "2026-10-27"
     },
     {
-      "id": 80,
+      "id": 82,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -885,7 +907,7 @@
       "date": "2026-10-27"
     },
     {
-      "id": 81,
+      "id": 83,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -896,7 +918,7 @@
       "date": "2026-10-24"
     },
     {
-      "id": 82,
+      "id": 84,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -907,7 +929,7 @@
       "date": "2026-10-23"
     },
     {
-      "id": 83,
+      "id": 85,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -918,7 +940,7 @@
       "date": "2026-10-23"
     },
     {
-      "id": 84,
+      "id": 86,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -929,7 +951,7 @@
       "date": "2026-10-23"
     },
     {
-      "id": 85,
+      "id": 87,
       "category": "Medtech",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -940,7 +962,7 @@
       "date": "2026-10-23"
     },
     {
-      "id": 86,
+      "id": 88,
       "category": "Generics",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -951,7 +973,7 @@
       "date": "2026-10-23"
     },
     {
-      "id": 87,
+      "id": 89,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -962,7 +984,7 @@
       "date": "2026-10-22"
     },
     {
-      "id": 88,
+      "id": 90,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -973,7 +995,7 @@
       "date": "2026-10-21"
     },
     {
-      "id": 89,
+      "id": 91,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -984,7 +1006,7 @@
       "date": "2026-10-20"
     },
     {
-      "id": 90,
+      "id": 92,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -995,7 +1017,7 @@
       "date": "2026-10-20"
     },
     {
-      "id": 91,
+      "id": 93,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1006,7 +1028,7 @@
       "date": "2026-10-19"
     },
     {
-      "id": 92,
+      "id": 94,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1017,7 +1039,7 @@
       "date": "2026-10-19"
     },
     {
-      "id": 93,
+      "id": 95,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1028,7 +1050,7 @@
       "date": "2026-10-19"
     },
     {
-      "id": 94,
+      "id": 96,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1039,7 +1061,7 @@
       "date": "2026-10-19"
     },
     {
-      "id": 95,
+      "id": 97,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1050,7 +1072,7 @@
       "date": "2026-10-16"
     },
     {
-      "id": 96,
+      "id": 98,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1061,7 +1083,7 @@
       "date": "2026-10-15"
     },
     {
-      "id": 97,
+      "id": 99,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1072,7 +1094,7 @@
       "date": "2026-10-15"
     },
     {
-      "id": 98,
+      "id": 100,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1083,7 +1105,7 @@
       "date": "2026-10-15"
     },
     {
-      "id": 99,
+      "id": 101,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1094,7 +1116,7 @@
       "date": "2026-10-14"
     },
     {
-      "id": 100,
+      "id": 102,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1105,7 +1127,7 @@
       "date": "2026-10-13"
     },
     {
-      "id": 101,
+      "id": 103,
       "category": "Global Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1116,7 +1138,7 @@
       "date": "2026-10-12"
     },
     {
-      "id": 102,
+      "id": 104,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1127,7 +1149,7 @@
       "date": "2026-10-12"
     },
     {
-      "id": 103,
+      "id": 105,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1138,7 +1160,7 @@
       "date": "2026-10-12"
     },
     {
-      "id": 104,
+      "id": 106,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1149,7 +1171,7 @@
       "date": "2026-10-09"
     },
     {
-      "id": 105,
+      "id": 107,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1160,7 +1182,7 @@
       "date": "2026-10-09"
     },
     {
-      "id": 106,
+      "id": 108,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1171,7 +1193,7 @@
       "date": "2026-10-08"
     },
     {
-      "id": 107,
+      "id": 109,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1182,7 +1204,7 @@
       "date": "2026-10-07"
     },
     {
-      "id": 108,
+      "id": 110,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1193,7 +1215,7 @@
       "date": "2026-10-07"
     },
     {
-      "id": 109,
+      "id": 111,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1204,7 +1226,7 @@
       "date": "2026-10-06"
     },
     {
-      "id": 110,
+      "id": 112,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1215,7 +1237,7 @@
       "date": "2026-10-06"
     },
     {
-      "id": 111,
+      "id": 113,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1226,7 +1248,7 @@
       "date": "2026-10-05"
     },
     {
-      "id": 112,
+      "id": 114,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1237,7 +1259,7 @@
       "date": "2026-10-05"
     },
     {
-      "id": 113,
+      "id": 115,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1248,7 +1270,7 @@
       "date": "2026-10-05"
     },
     {
-      "id": 114,
+      "id": 116,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1259,7 +1281,7 @@
       "date": "2026-10-02"
     },
     {
-      "id": 115,
+      "id": 117,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1270,7 +1292,7 @@
       "date": "2026-10-02"
     },
     {
-      "id": 116,
+      "id": 118,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1281,7 +1303,7 @@
       "date": "2026-10-02"
     },
     {
-      "id": 117,
+      "id": 119,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1292,7 +1314,7 @@
       "date": "2026-10-01"
     },
     {
-      "id": 118,
+      "id": 120,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -1303,7 +1325,7 @@
       "date": "2026-10-01"
     },
     {
-      "id": 119,
+      "id": 121,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1314,7 +1336,7 @@
       "date": "2026-10-01"
     },
     {
-      "id": 120,
+      "id": 122,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -1325,7 +1347,7 @@
       "date": "2026-09-30"
     },
     {
-      "id": 121,
+      "id": 123,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1336,7 +1358,7 @@
       "date": "2026-09-29"
     },
     {
-      "id": 122,
+      "id": 124,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -1347,7 +1369,7 @@
       "date": "2026-09-29"
     },
     {
-      "id": 123,
+      "id": 125,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1358,7 +1380,7 @@
       "date": "2026-09-29"
     },
     {
-      "id": 124,
+      "id": 126,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1369,7 +1391,7 @@
       "date": "2026-09-28"
     },
     {
-      "id": 125,
+      "id": 127,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -1380,7 +1402,7 @@
       "date": "2026-09-28"
     },
     {
-      "id": 126,
+      "id": 128,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1391,7 +1413,7 @@
       "date": "2026-09-25"
     },
     {
-      "id": 127,
+      "id": 129,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1402,7 +1424,7 @@
       "date": "2026-09-24"
     },
     {
-      "id": 128,
+      "id": 130,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1413,7 +1435,7 @@
       "date": "2026-09-23"
     },
     {
-      "id": 129,
+      "id": 131,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1424,7 +1446,7 @@
       "date": "2026-09-22"
     },
     {
-      "id": 130,
+      "id": 132,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1435,7 +1457,7 @@
       "date": "2026-09-21"
     },
     {
-      "id": 131,
+      "id": 133,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1446,7 +1468,7 @@
       "date": "2026-09-19"
     },
     {
-      "id": 132,
+      "id": 134,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1457,7 +1479,7 @@
       "date": "2026-09-19"
     },
     {
-      "id": 133,
+      "id": 135,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1468,7 +1490,7 @@
       "date": "2026-09-18"
     },
     {
-      "id": 134,
+      "id": 136,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1479,7 +1501,7 @@
       "date": "2026-09-18"
     },
     {
-      "id": 135,
+      "id": 137,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1490,7 +1512,7 @@
       "date": "2026-09-17"
     },
     {
-      "id": 136,
+      "id": 138,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1501,7 +1523,7 @@
       "date": "2026-09-17"
     },
     {
-      "id": 137,
+      "id": 139,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1512,7 +1534,7 @@
       "date": "2026-09-17"
     },
     {
-      "id": 138,
+      "id": 140,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1523,7 +1545,7 @@
       "date": "2026-09-14"
     },
     {
-      "id": 139,
+      "id": 141,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1534,7 +1556,7 @@
       "date": "2026-09-11"
     },
     {
-      "id": 140,
+      "id": 142,
       "category": "Global Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1545,7 +1567,7 @@
       "date": "2026-09-11"
     },
     {
-      "id": 141,
+      "id": 143,
       "category": "FDA Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1556,7 +1578,7 @@
       "date": "2026-09-09"
     },
     {
-      "id": 142,
+      "id": 144,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1567,7 +1589,7 @@
       "date": "2026-09-07"
     },
     {
-      "id": 143,
+      "id": 145,
       "category": "FDA Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1578,7 +1600,7 @@
       "date": "2026-09-04"
     },
     {
-      "id": 144,
+      "id": 146,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1589,7 +1611,7 @@
       "date": "2026-09-03"
     },
     {
-      "id": 145,
+      "id": 147,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -1600,7 +1622,7 @@
       "date": "2026-09-01"
     },
     {
-      "id": 146,
+      "id": 148,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1611,7 +1633,7 @@
       "date": "2026-08-31"
     },
     {
-      "id": 147,
+      "id": 149,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1622,7 +1644,7 @@
       "date": "2026-08-31"
     },
     {
-      "id": 148,
+      "id": 150,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1633,7 +1655,7 @@
       "date": "2026-08-28"
     },
     {
-      "id": 149,
+      "id": 151,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1644,7 +1666,7 @@
       "date": "2026-08-28"
     },
     {
-      "id": 150,
+      "id": 152,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1655,7 +1677,7 @@
       "date": "2026-08-26"
     },
     {
-      "id": 151,
+      "id": 153,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1666,7 +1688,7 @@
       "date": "2026-08-26"
     },
     {
-      "id": 152,
+      "id": 154,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1677,7 +1699,7 @@
       "date": "2026-08-25"
     },
     {
-      "id": 153,
+      "id": 155,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1688,7 +1710,7 @@
       "date": "2026-08-25"
     },
     {
-      "id": 154,
+      "id": 156,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1699,7 +1721,7 @@
       "date": "2026-08-24"
     },
     {
-      "id": 155,
+      "id": 157,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1710,7 +1732,7 @@
       "date": "2026-08-24"
     },
     {
-      "id": 156,
+      "id": 158,
       "category": "FDA Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1721,7 +1743,7 @@
       "date": "2026-08-19"
     },
     {
-      "id": 157,
+      "id": 159,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1732,7 +1754,7 @@
       "date": "2026-08-19"
     },
     {
-      "id": 158,
+      "id": 160,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1743,7 +1765,7 @@
       "date": "2026-08-19"
     },
     {
-      "id": 159,
+      "id": 161,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1754,7 +1776,7 @@
       "date": "2026-08-17"
     },
     {
-      "id": 160,
+      "id": 162,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1765,7 +1787,7 @@
       "date": "2026-08-17"
     },
     {
-      "id": 161,
+      "id": 163,
       "category": "Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1776,7 +1798,7 @@
       "date": "2026-08-13"
     },
     {
-      "id": 162,
+      "id": 164,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1787,7 +1809,7 @@
       "date": "2026-08-13"
     },
     {
-      "id": 163,
+      "id": 165,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1798,7 +1820,7 @@
       "date": "2026-08-12"
     },
     {
-      "id": 164,
+      "id": 166,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1809,7 +1831,7 @@
       "date": "2026-08-11"
     },
     {
-      "id": 165,
+      "id": 167,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1820,7 +1842,7 @@
       "date": "2026-08-10"
     },
     {
-      "id": 166,
+      "id": 168,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1831,7 +1853,7 @@
       "date": "2026-08-10"
     },
     {
-      "id": 167,
+      "id": 169,
       "category": "Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1842,7 +1864,7 @@
       "date": "2026-08-06"
     },
     {
-      "id": 168,
+      "id": 170,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1853,7 +1875,7 @@
       "date": "2026-08-05"
     },
     {
-      "id": 169,
+      "id": 171,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1864,7 +1886,7 @@
       "date": "2026-08-05"
     },
     {
-      "id": 170,
+      "id": 172,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -1875,7 +1897,7 @@
       "date": "2026-08-05"
     },
     {
-      "id": 171,
+      "id": 173,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1886,7 +1908,7 @@
       "date": "2026-08-03"
     },
     {
-      "id": 172,
+      "id": 174,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1897,7 +1919,7 @@
       "date": "2026-08-02"
     },
     {
-      "id": 173,
+      "id": 175,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -1908,7 +1930,7 @@
       "date": "2026-08-01"
     },
     {
-      "id": 174,
+      "id": 176,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -1919,7 +1941,7 @@
       "date": "2026-07-31"
     },
     {
-      "id": 175,
+      "id": 177,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1930,7 +1952,7 @@
       "date": "2026-07-27"
     },
     {
-      "id": 176,
+      "id": 178,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1941,7 +1963,7 @@
       "date": "2026-07-27"
     },
     {
-      "id": 177,
+      "id": 179,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -1952,7 +1974,7 @@
       "date": "2026-07-24"
     },
     {
-      "id": 178,
+      "id": 180,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -1963,7 +1985,7 @@
       "date": "2026-07-22"
     },
     {
-      "id": 179,
+      "id": 181,
       "category": "Regulatory / Legal",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -1974,7 +1996,7 @@
       "date": "2026-07-21"
     },
     {
-      "id": 180,
+      "id": 182,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -1985,7 +2007,7 @@
       "date": "2026-07-20"
     },
     {
-      "id": 181,
+      "id": 183,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -1996,7 +2018,7 @@
       "date": "2026-07-16"
     },
     {
-      "id": 182,
+      "id": 184,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2007,7 +2029,7 @@
       "date": "2026-07-16"
     },
     {
-      "id": 183,
+      "id": 185,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -2018,7 +2040,7 @@
       "date": "2026-07-16"
     },
     {
-      "id": 184,
+      "id": 186,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2029,7 +2051,7 @@
       "date": "2026-07-15"
     },
     {
-      "id": 185,
+      "id": 187,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2040,7 +2062,7 @@
       "date": "2026-07-15"
     },
     {
-      "id": 186,
+      "id": 188,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2051,7 +2073,7 @@
       "date": "2026-07-14"
     },
     {
-      "id": 187,
+      "id": 189,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2062,7 +2084,7 @@
       "date": "2026-07-14"
     },
     {
-      "id": 188,
+      "id": 190,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -2073,7 +2095,7 @@
       "date": "2026-07-13"
     },
     {
-      "id": 189,
+      "id": 191,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2084,7 +2106,7 @@
       "date": "2026-07-13"
     },
     {
-      "id": 190,
+      "id": 192,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -2095,7 +2117,7 @@
       "date": "2026-07-10"
     },
     {
-      "id": 191,
+      "id": 193,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2106,7 +2128,7 @@
       "date": "2026-07-10"
     },
     {
-      "id": 192,
+      "id": 194,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -2117,7 +2139,7 @@
       "date": "2026-07-09"
     },
     {
-      "id": 193,
+      "id": 195,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2128,7 +2150,7 @@
       "date": "2026-07-08"
     },
     {
-      "id": 194,
+      "id": 196,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2139,7 +2161,7 @@
       "date": "2026-07-07"
     },
     {
-      "id": 195,
+      "id": 197,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2150,7 +2172,7 @@
       "date": "2026-07-07"
     },
     {
-      "id": 196,
+      "id": 198,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2161,7 +2183,7 @@
       "date": "2026-07-06"
     },
     {
-      "id": 197,
+      "id": 199,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2172,7 +2194,7 @@
       "date": "2026-07-06"
     },
     {
-      "id": 198,
+      "id": 200,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -2183,7 +2205,7 @@
       "date": "2026-07-03"
     },
     {
-      "id": 199,
+      "id": 201,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2194,7 +2216,7 @@
       "date": "2026-07-01"
     },
     {
-      "id": 200,
+      "id": 202,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2205,7 +2227,7 @@
       "date": "2026-06-30"
     },
     {
-      "id": 201,
+      "id": 203,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -2216,7 +2238,7 @@
       "date": "2026-06-30"
     },
     {
-      "id": 202,
+      "id": 204,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2227,7 +2249,7 @@
       "date": "2026-06-29"
     },
     {
-      "id": 203,
+      "id": 205,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2238,7 +2260,7 @@
       "date": "2026-06-26"
     },
     {
-      "id": 204,
+      "id": 206,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -2249,7 +2271,7 @@
       "date": "2026-06-26"
     },
     {
-      "id": 205,
+      "id": 207,
       "category": "Generics",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -2260,7 +2282,7 @@
       "date": "2026-06-26"
     },
     {
-      "id": 206,
+      "id": 208,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -2271,7 +2293,7 @@
       "date": "2026-06-25"
     },
     {
-      "id": 207,
+      "id": 209,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2282,7 +2304,7 @@
       "date": "2026-06-24"
     },
     {
-      "id": 208,
+      "id": 210,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2293,7 +2315,7 @@
       "date": "2026-06-22"
     },
     {
-      "id": 209,
+      "id": 211,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2304,7 +2326,7 @@
       "date": "2026-06-22"
     },
     {
-      "id": 210,
+      "id": 212,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2315,7 +2337,7 @@
       "date": "2026-06-22"
     },
     {
-      "id": 211,
+      "id": 213,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2326,7 +2348,7 @@
       "date": "2026-06-19"
     },
     {
-      "id": 212,
+      "id": 214,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2337,7 +2359,7 @@
       "date": "2026-06-17"
     },
     {
-      "id": 213,
+      "id": 215,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2348,7 +2370,7 @@
       "date": "2026-06-17"
     },
     {
-      "id": 214,
+      "id": 216,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2359,7 +2381,7 @@
       "date": "2026-06-17"
     },
     {
-      "id": 215,
+      "id": 217,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2370,7 +2392,7 @@
       "date": "2026-06-09"
     },
     {
-      "id": 216,
+      "id": 218,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2381,7 +2403,7 @@
       "date": "2026-06-09"
     },
     {
-      "id": 217,
+      "id": 219,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2392,7 +2414,7 @@
       "date": "2026-06-08"
     },
     {
-      "id": 218,
+      "id": 220,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2403,7 +2425,7 @@
       "date": "2026-06-08"
     },
     {
-      "id": 219,
+      "id": 221,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2414,7 +2436,7 @@
       "date": "2026-06-07"
     },
     {
-      "id": 220,
+      "id": 222,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2425,7 +2447,7 @@
       "date": "2026-06-03"
     },
     {
-      "id": 221,
+      "id": 223,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2436,7 +2458,7 @@
       "date": "2026-06-03"
     },
     {
-      "id": 222,
+      "id": 224,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2447,7 +2469,7 @@
       "date": "2026-06-02"
     },
     {
-      "id": 223,
+      "id": 225,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2458,7 +2480,7 @@
       "date": "2026-06-02"
     },
     {
-      "id": 224,
+      "id": 226,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2469,7 +2491,7 @@
       "date": "2026-06-02"
     },
     {
-      "id": 225,
+      "id": 227,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2480,7 +2502,7 @@
       "date": "2026-06-01"
     },
     {
-      "id": 226,
+      "id": 228,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2491,7 +2513,7 @@
       "date": "2026-06-01"
     },
     {
-      "id": 227,
+      "id": 229,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2502,7 +2524,7 @@
       "date": "2026-06-01"
     },
     {
-      "id": 228,
+      "id": 230,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2513,7 +2535,7 @@
       "date": "2026-05-31"
     },
     {
-      "id": 229,
+      "id": 231,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2524,7 +2546,7 @@
       "date": "2026-05-31"
     },
     {
-      "id": 230,
+      "id": 232,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2535,7 +2557,7 @@
       "date": "2026-05-31"
     },
     {
-      "id": 231,
+      "id": 233,
       "category": "Medtech / Diagnostics",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -2546,7 +2568,7 @@
       "date": "2026-05-30"
     },
     {
-      "id": 232,
+      "id": 234,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2557,7 +2579,7 @@
       "date": "2026-05-29"
     },
     {
-      "id": 233,
+      "id": 235,
       "category": "FDA Biosimilar Policy",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -2568,7 +2590,7 @@
       "date": "2026-05-28"
     },
     {
-      "id": 234,
+      "id": 236,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2579,7 +2601,7 @@
       "date": "2026-05-28"
     },
     {
-      "id": 235,
+      "id": 237,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2590,7 +2612,7 @@
       "date": "2026-05-27"
     },
     {
-      "id": 236,
+      "id": 238,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2601,7 +2623,7 @@
       "date": "2026-05-26"
     },
     {
-      "id": 237,
+      "id": 239,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -2612,7 +2634,7 @@
       "date": "2026-05-22"
     },
     {
-      "id": 238,
+      "id": 240,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -2623,7 +2645,7 @@
       "date": "2026-05-22"
     },
     {
-      "id": 239,
+      "id": 241,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -2634,7 +2656,7 @@
       "date": "2026-05-22"
     },
     {
-      "id": 240,
+      "id": 242,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -2645,7 +2667,7 @@
       "date": "2026-05-20"
     },
     {
-      "id": 241,
+      "id": 243,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2656,7 +2678,7 @@
       "date": "2026-05-19"
     },
     {
-      "id": 242,
+      "id": 244,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2667,7 +2689,7 @@
       "date": "2026-05-18"
     },
     {
-      "id": 243,
+      "id": 245,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2678,7 +2700,7 @@
       "date": "2026-05-18"
     },
     {
-      "id": 244,
+      "id": 246,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2689,7 +2711,7 @@
       "date": "2026-05-15"
     },
     {
-      "id": 245,
+      "id": 247,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -2700,7 +2722,7 @@
       "date": "2026-05-14"
     },
     {
-      "id": 246,
+      "id": 248,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -2711,7 +2733,7 @@
       "date": "2026-05-12"
     },
     {
-      "id": 247,
+      "id": 249,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2722,7 +2744,7 @@
       "date": "2026-05-12"
     },
     {
-      "id": 248,
+      "id": 250,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2733,7 +2755,7 @@
       "date": "2026-05-12"
     },
     {
-      "id": 249,
+      "id": 251,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2744,7 +2766,7 @@
       "date": "2026-05-11"
     },
     {
-      "id": 250,
+      "id": 252,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2755,7 +2777,7 @@
       "date": "2026-05-10"
     },
     {
-      "id": 251,
+      "id": 253,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2766,7 +2788,7 @@
       "date": "2026-05-10"
     },
     {
-      "id": 252,
+      "id": 254,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -2777,7 +2799,7 @@
       "date": "2026-05-09"
     },
     {
-      "id": 253,
+      "id": 255,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -2788,7 +2810,7 @@
       "date": "2026-05-07"
     },
     {
-      "id": 254,
+      "id": 256,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2799,7 +2821,7 @@
       "date": "2026-05-07"
     },
     {
-      "id": 255,
+      "id": 257,
       "category": "Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2810,7 +2832,7 @@
       "date": "2026-05-05"
     },
     {
-      "id": 256,
+      "id": 258,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -2821,7 +2843,7 @@
       "date": "2026-05-05"
     },
     {
-      "id": 257,
+      "id": 259,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -2832,7 +2854,7 @@
       "date": "2026-05-04"
     },
     {
-      "id": 258,
+      "id": 260,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2843,7 +2865,7 @@
       "date": "2026-05-04"
     },
     {
-      "id": 259,
+      "id": 261,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -2854,7 +2876,7 @@
       "date": "2026-05-03"
     },
     {
-      "id": 260,
+      "id": 262,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -2865,7 +2887,7 @@
       "date": "2026-05-01"
     },
     {
-      "id": 261,
+      "id": 263,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -2876,7 +2898,7 @@
       "date": "2026-04-30"
     },
     {
-      "id": 262,
+      "id": 264,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -2887,7 +2909,7 @@
       "date": "2026-04-30"
     },
     {
-      "id": 263,
+      "id": 265,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -2898,7 +2920,7 @@
       "date": "2026-04-29"
     },
     {
-      "id": 264,
+      "id": 266,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2909,7 +2931,7 @@
       "date": "2026-04-28"
     },
     {
-      "id": 265,
+      "id": 267,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -2920,7 +2942,7 @@
       "date": "2026-04-24"
     },
     {
-      "id": 266,
+      "id": 268,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -2931,7 +2953,7 @@
       "date": "2026-04-24"
     },
     {
-      "id": 267,
+      "id": 269,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -2942,7 +2964,7 @@
       "date": "2026-04-22"
     },
     {
-      "id": 268,
+      "id": 270,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -2953,7 +2975,7 @@
       "date": "2026-04-20"
     },
     {
-      "id": 269,
+      "id": 271,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2964,7 +2986,7 @@
       "date": "2026-04-20"
     },
     {
-      "id": 270,
+      "id": 272,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -2975,7 +2997,7 @@
       "date": "2026-04-19"
     },
     {
-      "id": 271,
+      "id": 273,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -2986,7 +3008,7 @@
       "date": "2026-04-17"
     },
     {
-      "id": 272,
+      "id": 274,
       "category": "Industry / R&D",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -2997,7 +3019,7 @@
       "date": "2026-04-16"
     },
     {
-      "id": 273,
+      "id": 275,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3008,7 +3030,7 @@
       "date": "2026-04-15"
     },
     {
-      "id": 274,
+      "id": 276,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3019,7 +3041,7 @@
       "date": "2026-04-14"
     },
     {
-      "id": 275,
+      "id": 277,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3030,7 +3052,7 @@
       "date": "2026-04-13"
     },
     {
-      "id": 276,
+      "id": 278,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3041,7 +3063,7 @@
       "date": "2026-04-10"
     },
     {
-      "id": 277,
+      "id": 279,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3052,7 +3074,7 @@
       "date": "2026-04-10"
     },
     {
-      "id": 278,
+      "id": 280,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3063,7 +3085,7 @@
       "date": "2026-04-08"
     },
     {
-      "id": 279,
+      "id": 281,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3074,7 +3096,7 @@
       "date": "2026-04-07"
     },
     {
-      "id": 280,
+      "id": 282,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3085,7 +3107,7 @@
       "date": "2026-04-03"
     },
     {
-      "id": 281,
+      "id": 283,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -3096,7 +3118,7 @@
       "date": "2026-04-01"
     },
     {
-      "id": 282,
+      "id": 284,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3107,7 +3129,7 @@
       "date": "2026-03-31"
     },
     {
-      "id": 283,
+      "id": 285,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3118,7 +3140,7 @@
       "date": "2026-03-30"
     },
     {
-      "id": 284,
+      "id": 286,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3129,7 +3151,7 @@
       "date": "2026-03-30"
     },
     {
-      "id": 285,
+      "id": 287,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -3140,7 +3162,7 @@
       "date": "2026-03-30"
     },
     {
-      "id": 286,
+      "id": 288,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -3151,7 +3173,7 @@
       "date": "2026-03-27"
     },
     {
-      "id": 287,
+      "id": 289,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3162,7 +3184,7 @@
       "date": "2026-03-25"
     },
     {
-      "id": 288,
+      "id": 290,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -3173,7 +3195,7 @@
       "date": "2026-03-25"
     },
     {
-      "id": 289,
+      "id": 291,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -3184,7 +3206,7 @@
       "date": "2026-03-23"
     },
     {
-      "id": 290,
+      "id": 292,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3195,7 +3217,7 @@
       "date": "2026-03-20"
     },
     {
-      "id": 291,
+      "id": 293,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3206,7 +3228,7 @@
       "date": "2026-03-20"
     },
     {
-      "id": 292,
+      "id": 294,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3217,7 +3239,7 @@
       "date": "2026-03-20"
     },
     {
-      "id": 293,
+      "id": 295,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3228,7 +3250,7 @@
       "date": "2026-03-18"
     },
     {
-      "id": 294,
+      "id": 296,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3239,7 +3261,7 @@
       "date": "2026-03-16"
     },
     {
-      "id": 295,
+      "id": 297,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3250,7 +3272,7 @@
       "date": "2026-03-15"
     },
     {
-      "id": 296,
+      "id": 298,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -3261,7 +3283,7 @@
       "date": "2026-03-15"
     },
     {
-      "id": 297,
+      "id": 299,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -3272,7 +3294,7 @@
       "date": "2026-03-12"
     },
     {
-      "id": 298,
+      "id": 300,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3283,7 +3305,7 @@
       "date": "2026-03-12"
     },
     {
-      "id": 299,
+      "id": 301,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3294,7 +3316,7 @@
       "date": "2026-03-10"
     },
     {
-      "id": 300,
+      "id": 302,
       "category": "Medtech / Diagnostics",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3305,7 +3327,7 @@
       "date": "2026-03-10"
     },
     {
-      "id": 301,
+      "id": 303,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3316,7 +3338,7 @@
       "date": "2026-03-09"
     },
     {
-      "id": 302,
+      "id": 304,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -3327,7 +3349,7 @@
       "date": "2026-03-06"
     },
     {
-      "id": 303,
+      "id": 305,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3338,7 +3360,7 @@
       "date": "2026-03-05"
     },
     {
-      "id": 304,
+      "id": 306,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3349,7 +3371,7 @@
       "date": "2026-03-05"
     },
     {
-      "id": 305,
+      "id": 307,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3360,7 +3382,7 @@
       "date": "2026-03-02"
     },
     {
-      "id": 306,
+      "id": 308,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3371,7 +3393,7 @@
       "date": "2026-03-02"
     },
     {
-      "id": 307,
+      "id": 309,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -3382,7 +3404,7 @@
       "date": "2026-02-27"
     },
     {
-      "id": 308,
+      "id": 310,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3393,7 +3415,7 @@
       "date": "2026-02-27"
     },
     {
-      "id": 309,
+      "id": 311,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3404,7 +3426,7 @@
       "date": "2026-02-27"
     },
     {
-      "id": 310,
+      "id": 312,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3415,7 +3437,7 @@
       "date": "2026-02-26"
     },
     {
-      "id": 311,
+      "id": 313,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3426,7 +3448,7 @@
       "date": "2026-02-25"
     },
     {
-      "id": 312,
+      "id": 314,
       "category": "Industry / R&D",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3437,7 +3459,7 @@
       "date": "2026-02-24"
     },
     {
-      "id": 313,
+      "id": 315,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3448,7 +3470,7 @@
       "date": "2026-02-23"
     },
     {
-      "id": 314,
+      "id": 316,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3459,7 +3481,7 @@
       "date": "2026-02-20"
     },
     {
-      "id": 315,
+      "id": 317,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3470,7 +3492,7 @@
       "date": "2026-02-20"
     },
     {
-      "id": 316,
+      "id": 318,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3481,7 +3503,7 @@
       "date": "2026-02-19"
     },
     {
-      "id": 317,
+      "id": 319,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -3492,7 +3514,7 @@
       "date": "2026-02-18"
     },
     {
-      "id": 318,
+      "id": 320,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3503,7 +3525,7 @@
       "date": "2026-02-18"
     },
     {
-      "id": 319,
+      "id": 321,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3514,7 +3536,7 @@
       "date": "2026-02-17"
     },
     {
-      "id": 320,
+      "id": 322,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3525,7 +3547,7 @@
       "date": "2026-02-16"
     },
     {
-      "id": 321,
+      "id": 323,
       "category": "Medtech / Diagnostics",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3536,7 +3558,7 @@
       "date": "2026-02-15"
     },
     {
-      "id": 322,
+      "id": 324,
       "category": "Industry / R&D",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3547,7 +3569,7 @@
       "date": "2026-02-13"
     },
     {
-      "id": 323,
+      "id": 325,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3558,7 +3580,7 @@
       "date": "2026-02-12"
     },
     {
-      "id": 324,
+      "id": 326,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3569,7 +3591,7 @@
       "date": "2026-02-10"
     },
     {
-      "id": 325,
+      "id": 327,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3580,7 +3602,7 @@
       "date": "2026-02-10"
     },
     {
-      "id": 326,
+      "id": 328,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3591,7 +3613,7 @@
       "date": "2026-02-09"
     },
     {
-      "id": 327,
+      "id": 329,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3602,7 +3624,7 @@
       "date": "2026-02-09"
     },
     {
-      "id": 328,
+      "id": 330,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3613,7 +3635,7 @@
       "date": "2026-02-08"
     },
     {
-      "id": 329,
+      "id": 331,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3624,7 +3646,7 @@
       "date": "2026-02-05"
     },
     {
-      "id": 330,
+      "id": 332,
       "category": "Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -3635,7 +3657,7 @@
       "date": "2026-02-05"
     },
     {
-      "id": 331,
+      "id": 333,
       "category": "Medtech / Diagnostics",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3646,7 +3668,7 @@
       "date": "2026-02-05"
     },
     {
-      "id": 332,
+      "id": 334,
       "category": "Accelerated Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -3657,7 +3679,7 @@
       "date": "2026-02-02"
     },
     {
-      "id": 333,
+      "id": 335,
       "category": "Complete Response Letter",
       "catClass": "cat-crl",
       "borderClass": "border-crl",
@@ -3668,7 +3690,7 @@
       "date": "2026-01-30"
     },
     {
-      "id": 334,
+      "id": 336,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -3679,7 +3701,7 @@
       "date": "2026-01-30"
     },
     {
-      "id": 335,
+      "id": 337,
       "category": "EU Regulatory",
       "catClass": "cat-eu",
       "borderClass": "border-eu",
@@ -3690,7 +3712,7 @@
       "date": "2026-01-30"
     },
     {
-      "id": 336,
+      "id": 338,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3701,7 +3723,7 @@
       "date": "2026-01-28"
     },
     {
-      "id": 337,
+      "id": 339,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -3712,7 +3734,7 @@
       "date": "2026-01-26"
     },
     {
-      "id": 338,
+      "id": 340,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3723,7 +3745,7 @@
       "date": "2026-01-23"
     },
     {
-      "id": 339,
+      "id": 341,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3734,7 +3756,7 @@
       "date": "2026-01-23"
     },
     {
-      "id": 340,
+      "id": 342,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3745,7 +3767,7 @@
       "date": "2026-01-22"
     },
     {
-      "id": 341,
+      "id": 343,
       "category": "FDA Drug Approval",
       "catClass": "cat-approval",
       "borderClass": "border-approval",
@@ -3756,7 +3778,7 @@
       "date": "2026-01-21"
     },
     {
-      "id": 342,
+      "id": 344,
       "category": "Generics / Value-Added",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -3767,7 +3789,7 @@
       "date": "2026-01-20"
     },
     {
-      "id": 343,
+      "id": 345,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3778,7 +3800,7 @@
       "date": "2026-01-16"
     },
     {
-      "id": 344,
+      "id": 346,
       "category": "Industry / R&D",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3789,7 +3811,7 @@
       "date": "2026-01-15"
     },
     {
-      "id": 345,
+      "id": 347,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -3800,7 +3822,7 @@
       "date": "2026-01-15"
     },
     {
-      "id": 346,
+      "id": 348,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3811,7 +3833,7 @@
       "date": "2026-01-14"
     },
     {
-      "id": 347,
+      "id": 349,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -3822,7 +3844,7 @@
       "date": "2026-01-14"
     },
     {
-      "id": 348,
+      "id": 350,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3833,7 +3855,7 @@
       "date": "2026-01-13"
     },
     {
-      "id": 349,
+      "id": 351,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3844,7 +3866,7 @@
       "date": "2026-01-13"
     },
     {
-      "id": 350,
+      "id": 352,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3855,7 +3877,7 @@
       "date": "2026-01-13"
     },
     {
-      "id": 351,
+      "id": 353,
       "category": "Biosimilar",
       "catClass": "cat-biosimilar",
       "borderClass": "border-biosimilar",
@@ -3866,7 +3888,7 @@
       "date": "2026-01-13"
     },
     {
-      "id": 352,
+      "id": 354,
       "category": "M&A / Deals",
       "catClass": "cat-deals",
       "borderClass": "border-deals",
@@ -3877,7 +3899,7 @@
       "date": "2026-01-13"
     },
     {
-      "id": 353,
+      "id": 355,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3888,7 +3910,7 @@
       "date": "2026-01-13"
     },
     {
-      "id": 354,
+      "id": 356,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3899,7 +3921,7 @@
       "date": "2026-01-13"
     },
     {
-      "id": 355,
+      "id": 357,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3910,7 +3932,7 @@
       "date": "2026-01-12"
     },
     {
-      "id": 356,
+      "id": 358,
       "category": "FDA Regulatory",
       "catClass": "cat-regulatory",
       "borderClass": "border-regulatory",
@@ -3921,7 +3943,7 @@
       "date": "2026-01-10"
     },
     {
-      "id": 357,
+      "id": 359,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3932,7 +3954,7 @@
       "date": "2026-01-08"
     },
     {
-      "id": 358,
+      "id": 360,
       "category": "Medtech / Diagnostics",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3943,7 +3965,7 @@
       "date": "2026-01-08"
     },
     {
-      "id": 359,
+      "id": 361,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3954,7 +3976,7 @@
       "date": "2026-01-06"
     },
     {
-      "id": 360,
+      "id": 362,
       "category": "Phase III Clinical Trial",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
@@ -3965,7 +3987,7 @@
       "date": "2026-01-06"
     },
     {
-      "id": 361,
+      "id": 363,
       "category": "Industry Outlook",
       "catClass": "cat-outlook",
       "borderClass": "border-outlook",
@@ -3976,7 +3998,7 @@
       "date": "2026-01-05"
     },
     {
-      "id": 362,
+      "id": 364,
       "category": "Phase III / Approvals",
       "catClass": "cat-phase3",
       "borderClass": "border-phase3",
